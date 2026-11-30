@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+  <!-- SEO Meta Tags (Demo / Customizable) -->
+  <title>Abacus Learning Centre | Mental Mathematics & Abacus Training Institute</title>
+  <meta name="description"
+    content="Discover structured Abacus mental math training for children. Build speed calculation, sharp concentration, memory retention, and lasting math confidence with our child-friendly offline classes.">
+  <meta name="keywords"
+    content="Abacus classes, mental arithmetic, kids math training, brain development, speed math, abacus institute, offline abacus classes">
+  <meta name="author" content="Abacus Learning Centre">
+
+  <!-- Open Graph / Social Sharing (Demo Placeholders) -->
+  <meta property="og:title" content="Abacus Learning Centre | Mental Math Training for Kids">
+  <meta property="og:description"
+    content="Build strong mathematical foundation, focus, and confidence in your child through engaging Abacus training.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://demo-abacus-institute.com">
+
+  <!-- Google Fonts: Poppins (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       SECTION 1: NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="header" role="banner">
+    <div class="header-container">
+      <!-- Institute Brand / Logo Placeholder -->
+      <a href="#home" class="brand-logo" aria-label="Abacus Learning Centre Homepage">
+        <div class="brand-icon" aria-hidden="true">
+          <!-- Abacus Frame SVG Icon -->
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="18" rx="2"></rect>
+            <line x1="2" y1="8" x2="22" y2="8"></line>
+            <line x1="6" y1="3" x2="6" y2="21"></line>
+            <line x1="12" y1="3" x2="12" y2="21"></line>
+            <line x1="18" y1="3" x2="18" y2="21"></line>
+            <!-- Beads -->
+            <circle cx="6" cy="5.5" r="1.5" fill="currentColor"></circle>
+            <circle cx="12" cy="5.5" r="1.5" fill="currentColor"></circle>
+            <circle cx="18" cy="12" r="1.5" fill="currentColor"></circle>
+            <circle cx="6" cy="15" r="1.5" fill="currentColor"></circle>
+            <circle cx="12" cy="18" r="1.5" fill="currentColor"></circle>
+            <circle cx="18" cy="16" r="1.5" fill="currentColor"></circle>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ABACUS</span>
+          <span class="brand-subtitle">LEARNING CENTRE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu (Visible on Desktop >= 1024px) -->
+      <nav class="desktop-nav" id="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list" role="menubar">
+          <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+          <li role="none"><a href="#about" class="nav-link" role="menuitem">About Us</a></li>
+          <li role="none"><a href="#abacus-intro" class="nav-link" role="menuitem">What is Abacus?</a></li>
+          <li role="none"><a href="#courses" class="nav-link" role="menuitem">Courses</a></li>
+          <li role="none"><a href="#benefits" class="nav-link" role="menuitem">Benefits</a></li>
+          <li role="none"><a href="#gallery" class="nav-link" role="menuitem">Gallery</a></li>
+          <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <div class="header-action">
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobile-nav">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       MOBILE NAVIGATION FULL-SCREEN DRAWER (DIRECT BODY CHILD)
+       ========================================================================= -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" aria-hidden="true"></div>
+
+  <nav class="mobile-nav-drawer" id="mobile-nav" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <!-- Mobile Drawer Header -->
+      <div class="mobile-nav-header">
+        <div class="brand-text">
+          <span class="brand-title">ABACUS</span>
+          <span class="brand-subtitle">LEARNING CENTRE</span>
+        </div>
+        <button type="button" class="mobile-nav-close" id="mobile-nav-close" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Links -->
+      <ul class="mobile-nav-list" role="menu">
+        <li role="none"><a href="#home" class="mobile-nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="mobile-nav-link" role="menuitem">About Us</a></li>
+        <li role="none"><a href="#abacus-intro" class="mobile-nav-link" role="menuitem">What is Abacus?</a></li>
+        <li role="none"><a href="#courses" class="mobile-nav-link" role="menuitem">Courses</a></li>
+        <li role="none"><a href="#benefits" class="mobile-nav-link" role="menuitem">Benefits</a></li>
+        <li role="none"><a href="#gallery" class="mobile-nav-link" role="menuitem">Gallery</a></li>
+        <li role="none"><a href="#contact" class="mobile-nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Drawer WhatsApp Action -->
+      <div class="mobile-nav-footer">
+        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+          class="btn btn-whatsapp js-whatsapp-btn"
+          data-msg="Hello! I would like to enquire about your Abacus training programme for my child.">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.63C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.54 18.83L4.43 19.65L5.26 16.62L5.06 16.3C4.24 14.99 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.57 14.37C16.32 14.24 15.11 13.65 14.88 13.56C14.65 13.48 14.49 13.44 14.32 13.69C14.16 13.94 13.69 14.49 13.55 14.65C13.41 14.81 13.27 14.83 13.02 14.71C12.77 14.58 11.97 14.32 11.02 13.48C10.28 12.82 9.78 12.01 9.64 11.76C9.5 11.51 9.63 11.38 9.75 11.25C9.86 11.14 10 10.96 10.12 10.82C10.24 10.68 10.28 10.58 10.36 10.42C10.44 10.25 10.4 10.11 10.34 9.98C10.28 9.86 9.79 8.65 9.58 8.16C9.39 7.68 9.18 7.74 9.03 7.73H8.56C8.39 7.73 8.13 7.79 7.9 8.04C7.68 8.29 7.04 8.89 7.04 10.11C7.04 11.33 7.93 12.51 8.05 12.67C8.17 12.83 9.8 15.34 12.28 16.42C12.87 16.67 13.33 16.82 13.69 16.94C14.28 17.13 14.82 17.1 15.25 17.04C15.72 16.97 16.7 16.44 16.91 15.86C17.11 15.28 17.11 14.79 17.05 14.69C16.99 14.59 16.82 14.51 16.57 14.37Z" />
+          </svg>
+          <span>Enquire on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main id="main-content">
+
+    <!-- =========================================================================
+         SECTION 2: HERO BANNER
+         ========================================================================= -->
+    <section class="section hero-section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-container">
+        <!-- Hero Text Column -->
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>SMART LEARNING • BRIGHTER FUTURE</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            Build Strong Math Skills with <span class="text-highlight">Abacus Learning</span>
+          </h1>
+
+          <p class="hero-description">
+            Help children develop calculation skills, concentration and confidence through engaging offline Abacus
+            training. Give your child the gift of mental agility and lifelong mathematical curiosity.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg js-whatsapp-btn"
+              data-msg="Hello! I would like to enquire about Abacus training for my child. Please provide details regarding classes and admissions.">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.63C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.54 18.83L4.43 19.65L5.26 16.62L5.06 16.3C4.24 14.99 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.57 14.37C16.32 14.24 15.11 13.65 14.88 13.56C14.65 13.48 14.49 13.44 14.32 13.69C14.16 13.94 13.69 14.49 13.55 14.65C13.41 14.81 13.27 14.83 13.02 14.71C12.77 14.58 11.97 14.32 11.02 13.48C10.28 12.82 9.78 12.01 9.64 11.76C9.5 11.51 9.63 11.38 9.75 11.25C9.86 11.14 10 10.96 10.12 10.82C10.24 10.68 10.28 10.58 10.36 10.42C10.44 10.25 10.4 10.11 10.34 9.98C10.28 9.86 9.79 8.65 9.58 8.16C9.39 7.68 9.18 7.74 9.03 7.73H8.56C8.39 7.73 8.13 7.79 7.9 8.04C7.68 8.29 7.04 8.89 7.04 10.11C7.04 11.33 7.93 12.51 8.05 12.67C8.17 12.83 9.8 15.34 12.28 16.42C12.87 16.67 13.33 16.82 13.69 16.94C14.28 17.13 14.82 17.1 15.25 17.04C15.72 16.97 16.7 16.44 16.91 15.86C17.11 15.28 17.11 14.79 17.05 14.69C16.99 14.59 16.82 14.51 16.57 14.37Z" />
+              </svg>
+              <span>Enquire on WhatsApp</span>
+            </a>
+            <a href="#courses" class="btn btn-outline btn-lg">
+              <span>Explore Our Course</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd"
+                  d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                  clip-rule="evenodd" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Trust Badges Strip -->
+          <div class="hero-trust-bar">
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">🎯</span>
+              <span class="trust-label">Ages 5 to 13 Years</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">🏫</span>
+              <span class="trust-label">Offline Classroom Batches</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">📈</span>
+              <span class="trust-label">Step-by-Step Levels</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Column -->
+        <div class="hero-media">
+          <div class="hero-image-wrapper">
+            <!-- Hero Banner Real Image -->
+            <div class="hero-image-card">
+              <img src="assets/images/hero.png" alt="Children actively learning Abacus in a bright modern classroom"
+                class="hero-img" width="1200" height="750" fetchpriority="high">
+            </div>
+
+            <!-- Accent Badges (Floating on Desktop, Clean Grid on Mobile) -->
+            <div class="hero-stat-badges">
+              <div class="floating-stat-card floating-card-1" aria-hidden="true">
+                <div class="floating-icon">💡</div>
+                <div class="floating-info">
+                  <span class="floating-title">Mental Arithmetic</span>
+                  <span class="floating-subtitle">Speed & Accuracy Focus</span>
+                </div>
+              </div>
+
+              <div class="floating-stat-card floating-card-2" aria-hidden="true">
+                <div class="floating-icon">✨</div>
+                <div class="floating-info">
+                  <span class="floating-title">Hands-On Practice</span>
+                  <span class="floating-subtitle">Tactile Bead Learning</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 3: ABOUT US
+         ========================================================================= -->
+    <section class="section section-soft" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <!-- About Media Real Image -->
+          <div class="about-media">
+            <div class="about-image-card">
+              <img src="assets/images/about.png"
+                alt="Abacus instructor teaching children in a friendly and supportive environment" class="about-img"
+                width="800" height="600" loading="lazy">
+            </div>
+          </div>
+
+          <!-- About Information Content -->
+          <div class="about-content">
+            <div class="section-tag">ABOUT OUR INSTITUTE</div>
+            <h2 class="section-title" id="about-title">Learning Today, Building Brighter Futures</h2>
+
+            <p class="about-text">
+              Welcome to <strong>Abacus Learning Centre</strong>, where children explore the world of numbers through
+              engaging and structured Abacus learning. Our learning approach focuses on developing mathematical
+              understanding and confidence in a supportive environment.
+            </p>
+            <p class="about-text">
+              By turning abstract mathematical concepts into concrete bead movements, children naturally cultivate
+              focus, analytical thinking, and mental clarity that benefit all areas of school and daily life.
+            </p>
+
+            <!-- Three Core Feature Highlights -->
+            <div class="about-features">
+              <div class="feature-item">
+                <div class="feature-bullet" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="feature-heading">Child-Friendly Learning</h3>
+                  <p class="feature-desc">Playful, patient, and encouraging sessions designed to keep young minds
+                    enthusiastic.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-bullet" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="feature-heading">Structured Training</h3>
+                  <p class="feature-desc">Progressive step-by-step syllabus that moves from basic bead identification to
+                    mental mastery.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-bullet" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="feature-heading">Supportive Environment</h3>
+                  <p class="feature-desc">Small batch sizes ensuring personal attention and individualized learning
+                    pace.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- WhatsApp enquiry trigger -->
+            <div class="about-action">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary js-whatsapp-btn"
+                data-msg="Hello! I would like to know more about the teaching methodology and admission process at Abacus Learning Centre.">
+                <span>Learn More on WhatsApp</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" width="16" height="16" fill="currentColor"
+                  aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                    clip-rule="evenodd" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 4: INTRODUCTION TO ABACUS
+         ========================================================================= -->
+    <section class="section" id="abacus-intro" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">DISCOVER THE METHOD</div>
+          <h2 class="section-title" id="intro-title">What is Abacus Learning?</h2>
+          <p class="section-subtitle">
+            Abacus is a learning method that introduces children to calculations using a traditional counting tool. With
+            regular guided practice, students learn number operations and gradually develop mental calculation
+            techniques.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+          <!-- Abacus Tool Real Image -->
+          <div class="intro-media">
+            <div class="intro-image-card">
+              <img src="assets/images/abacus-tool.png" alt="Detailed Soroban counting frame with wooden beads"
+                class="intro-img" width="960" height="600" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Information Card Explaining the Method -->
+          <div class="intro-info-card">
+            <div class="info-card-header">
+              <span class="info-badge">How It Works</span>
+              <h3 class="info-card-title">From Physical Beads to Mental Picture</h3>
+            </div>
+
+            <div class="info-card-body">
+              <div class="method-step">
+                <div class="method-number">1</div>
+                <div class="method-details">
+                  <h4 class="method-title">Visual & Tactile Calculation</h4>
+                  <p class="method-text">Children use both hands to manipulate beads on the abacus frame, translating
+                    abstract numerals into concrete physical positions.</p>
+                </div>
+              </div>
+
+              <div class="method-step">
+                <div class="method-number">2</div>
+                <div class="method-details">
+                  <h4 class="method-title">Formula Familiarity & Speed</h4>
+                  <p class="method-text">Step-by-step arithmetic formulas (addition, subtraction, multiplication) are
+                    practiced with guided precision.</p>
+                </div>
+              </div>
+
+              <div class="method-step">
+                <div class="method-number">3</div>
+                <div class="method-details">
+                  <h4 class="method-title">Mental Visualization (Anzan)</h4>
+                  <p class="method-text">Gradually, children visualize the abacus in their mind’s eye, moving beads
+                    mentally to compute swiftly without paper or calculator.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card-footer">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-whatsapp js-whatsapp-btn"
+                data-msg="Hello! I would like to know how Abacus learning can benefit my child. Please share more details.">
+                <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.63C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.54 18.83L4.43 19.65L5.26 16.62L5.06 16.3C4.24 14.99 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.57 14.37C16.32 14.24 15.11 13.65 14.88 13.56C14.65 13.48 14.49 13.44 14.32 13.69C14.16 13.94 13.69 14.49 13.55 14.65C13.41 14.81 13.27 14.83 13.02 14.71C12.77 14.58 11.97 14.32 11.02 13.48C10.28 12.82 9.78 12.01 9.64 11.76C9.5 11.51 9.63 11.38 9.75 11.25C9.86 11.14 10 10.96 10.12 10.82C10.24 10.68 10.28 10.58 10.36 10.42C10.44 10.25 10.4 10.11 10.34 9.98C10.28 9.86 9.79 8.65 9.58 8.16C9.39 7.68 9.18 7.74 9.03 7.73H8.56C8.39 7.73 8.13 7.79 7.9 8.04C7.68 8.29 7.04 8.89 7.04 10.11C7.04 11.33 7.93 12.51 8.05 12.67C8.17 12.83 9.8 15.34 12.28 16.42C12.87 16.67 13.33 16.82 13.69 16.94C14.28 17.13 14.82 17.1 15.25 17.04C15.72 16.97 16.7 16.44 16.91 15.86C17.11 15.28 17.11 14.79 17.05 14.69C16.99 14.59 16.82 14.51 16.57 14.37Z" />
+                </svg>
+                <span>Ask About Abacus for Your Child</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 5: ABACUS COURSE LEVELS (DEMO CONTENT)
+         ========================================================================= -->
+    <section class="section section-soft" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">STRUCTURED SYLLABUS</div>
+          <h2 class="section-title" id="courses-title">Our Abacus Learning Programme</h2>
+          <p class="section-subtitle">
+            Explore a structured learning journey designed to help children build their calculation skills step by step.
+          </p>
+          <div class="demo-notice-pill">
+            <span class="notice-icon" aria-hidden="true">ℹ️</span>
+            <span>Demonstration Curriculum Outline • Specific level breakdown will be updated upon client
+              confirmation</span>
+          </div>
+        </div>
+
+        <!-- 4 Demo Course Level Cards -->
+        <div class="courses-grid">
+          <!-- Level 1: Foundation Level -->
+          <article class="course-card">
+            <div class="course-card-header">
+              <span class="course-level-badge">Stage 01</span>
+              <div class="course-icon" aria-hidden="true">🌱</div>
+            </div>
+            <h3 class="course-title">Foundation Level</h3>
+            <p class="course-desc">
+              Introduction to basic number concepts, physical bead recognition, proper finger movement and single-digit
+              addition.
+            </p>
+            <div class="course-focus-box">
+              <span class="focus-label">Learning Focus:</span>
+              <ul class="focus-list">
+                <li>Bead values and frame parts</li>
+                <li>Proper thumb & index finger technique</li>
+                <li>Simple 1-digit addition & subtraction</li>
+              </ul>
+            </div>
+            <div class="course-card-footer">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm js-whatsapp-btn"
+                data-msg="Hello! I would like to know about the Foundation Level Abacus course for my child.">
+                <span>Enquire Foundation Level</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Level 2: Beginner Level -->
+          <article class="course-card">
+            <div class="course-card-header">
+              <span class="course-level-badge">Stage 02</span>
+              <div class="course-icon" aria-hidden="true">⭐</div>
+            </div>
+            <h3 class="course-title">Beginner Level</h3>
+            <p class="course-desc">
+              Students advance to double-digit operations, complementary numbers (Big Friends and Little Friends
+              formulas) and introductory mental visualization.
+            </p>
+            <div class="course-focus-box">
+              <span class="focus-label">Learning Focus:</span>
+              <ul class="focus-list">
+                <li>Formulas of 5 and 10 complements</li>
+                <li>2-digit calculations on the abacus</li>
+                <li>Basic mental arithmetic exercises</li>
+              </ul>
+            </div>
+            <div class="course-card-footer">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm js-whatsapp-btn"
+                data-msg="Hello! I would like to know about the Beginner Level Abacus course for my child.">
+                <span>Enquire Beginner Level</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Level 3: Intermediate Level -->
+          <article class="course-card">
+            <div class="course-card-header">
+              <span class="course-level-badge">Stage 03</span>
+              <div class="course-icon" aria-hidden="true">🚀</div>
+            </div>
+            <h3 class="course-title">Intermediate Level</h3>
+            <p class="course-desc">
+              Transitioning to multi-digit speed calculations, introduction to abacus multiplication concepts, and
+              strengthening mental speed drills.
+            </p>
+            <div class="course-focus-box">
+              <span class="focus-label">Learning Focus:</span>
+              <ul class="focus-list">
+                <li>3-digit addition and subtraction</li>
+                <li>Introduction to multiplication tables on abacus</li>
+                <li>Timed speed and accuracy drills</li>
+              </ul>
+            </div>
+            <div class="course-card-footer">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm js-whatsapp-btn"
+                data-msg="Hello! I would like to know about the Intermediate Level Abacus course for my child.">
+                <span>Enquire Intermediate Level</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Level 4: Advanced Level -->
+          <article class="course-card">
+            <div class="course-card-header">
+              <span class="course-level-badge">Stage 04</span>
+              <div class="course-icon" aria-hidden="true">🏆</div>
+            </div>
+            <h3 class="course-title">Advanced Level</h3>
+            <p class="course-desc">
+              Mastering complex operations including multi-digit multiplication, division, and high-speed mental
+              calculations without using physical tools.
+            </p>
+            <div class="course-focus-box">
+              <span class="focus-label">Learning Focus:</span>
+              <ul class="focus-list">
+                <li>Long multiplication and division</li>
+                <li>Advanced mental calculation (Anzan)</li>
+                <li>High-level focus and problem solving</li>
+              </ul>
+            </div>
+            <div class="course-card-footer">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm js-whatsapp-btn"
+                data-msg="Hello! I would like to know about the Advanced Level Abacus course for my child.">
+                <span>Enquire Advanced Level</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 6: BENEFITS OF ABACUS LEARNING
+         ========================================================================= -->
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">CHILD DEVELOPMENT</div>
+          <h2 class="section-title" id="benefits-title">More Than Just Mathematics</h2>
+          <p class="section-subtitle">
+            Abacus training nurtures essential cognitive faculties that support overall academic interest, classroom
+            confidence, and lifelong learning habits.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <!-- Benefit 1: Calculation Skills -->
+          <div class="benefit-card">
+            <div class="benefit-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                <line x1="8" y1="6" x2="16" y2="6"></line>
+                <line x1="16" y1="14" x2="16" y2="18"></line>
+                <path d="M16 10h.01"></path>
+                <path d="M12 10h.01"></path>
+                <path d="M8 10h.01"></path>
+                <path d="M12 14h.01"></path>
+                <path d="M8 14h.01"></path>
+                <path d="M12 18h.01"></path>
+                <path d="M8 18h.01"></path>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Calculation Skills</h3>
+            <p class="benefit-desc">Children learn to perform fundamental arithmetic operations accurately and with
+              greater computational ease.</p>
+          </div>
+
+          <!-- Benefit 2: Concentration -->
+          <div class="benefit-card">
+            <div class="benefit-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Concentration</h3>
+            <p class="benefit-desc">Tracking bead movements and maintaining mental calculation sequences encourages
+              sustained attention and focus.</p>
+          </div>
+
+          <!-- Benefit 3: Memory Development -->
+          <div class="benefit-card">
+            <div class="benefit-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Memory Development</h3>
+            <p class="benefit-desc">Regular mental visualization of beads assists children in exercising visual and
+              working memory capacity.</p>
+          </div>
+
+          <!-- Benefit 4: Logical Thinking -->
+          <div class="benefit-card">
+            <div class="benefit-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Logical Thinking</h3>
+            <p class="benefit-desc">Understanding formula combinations promotes structured reasoning and methodical
+              approach to problems.</p>
+          </div>
+
+          <!-- Benefit 5: Confidence -->
+          <div class="benefit-card">
+            <div class="benefit-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Confidence</h3>
+            <p class="benefit-desc">Mastering mathematical tasks step-by-step reduces fear of numbers and fosters a
+              positive self-belief in school.</p>
+          </div>
+
+          <!-- Benefit 6: Problem-Solving Skills -->
+          <div class="benefit-card">
+            <div class="benefit-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Problem-Solving Skills</h3>
+            <p class="benefit-desc">Breaking down calculation challenges equips children with structured analytical
+              patterns for multi-step tasks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 7: HOW OUR LEARNING PROCESS WORKS
+         ========================================================================= -->
+    <section class="section section-soft" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">OUR METHODOLOGY</div>
+          <h2 class="section-title" id="process-title">A Simple Journey Towards Better Learning</h2>
+          <p class="section-subtitle">
+            Our classroom sessions follow a progressive 3-step learning pathway designed to make mental mathematics
+            intuitive and joyful.
+          </p>
+        </div>
+
+        <div class="process-flow">
+          <!-- Step 1 -->
+          <div class="process-step">
+            <div class="step-badge">
+              <span class="step-num">01</span>
+            </div>
+            <div class="step-card">
+              <div class="step-icon-wrap" aria-hidden="true">🧩</div>
+              <h3 class="step-title">Introduction</h3>
+              <p class="step-desc">
+                Children become familiar with numbers, basic quantities, and the tactile Abacus counting frame in an
+                encouraging setting.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-step">
+            <div class="step-badge">
+              <span class="step-num">02</span>
+            </div>
+            <div class="step-card">
+              <div class="step-icon-wrap" aria-hidden="true">✏️</div>
+              <h3 class="step-title">Guided Practice</h3>
+              <p class="step-desc">
+                Students learn clear calculation techniques and formulas with attentive, hands-on teacher guidance and
+                positive reinforcement.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-step">
+            <div class="step-badge">
+              <span class="step-num">03</span>
+            </div>
+            <div class="step-card">
+              <div class="step-icon-wrap" aria-hidden="true">🚀</div>
+              <h3 class="step-title">Continuous Learning</h3>
+              <p class="step-desc">
+                Regular offline practice sessions help students strengthen their calculation skills, memory retention,
+                and mental calculation speed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 8: WHY CHOOSE US?
+         ========================================================================= -->
+    <section class="section" id="why-choose-us" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why-grid">
+          <!-- Why Choose Content Column -->
+          <div class="why-content">
+            <div class="section-tag">PARENT ASSURANCE</div>
+            <h2 class="section-title" id="why-title">Why Parents Can Choose Our Learning Centre</h2>
+            <p class="section-subtitle-left">
+              We provide a supportive and joyful atmosphere where every child receives the encouragement they need to
+              flourish in mathematical learning.
+            </p>
+
+            <ul class="why-list">
+              <li class="why-list-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Structured Learning Approach</h3>
+                  <p class="why-item-desc">Carefully calibrated progression so every child builds solid understanding
+                    before moving to higher stages.</p>
+                </div>
+              </li>
+
+              <li class="why-list-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Friendly Teaching Environment</h3>
+                  <p class="why-item-desc">Patient instructors who understand child psychology, ensuring classes remain
+                    engaging and pressure-free.</p>
+                </div>
+              </li>
+
+              <li class="why-list-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Individual Learning Support</h3>
+                  <p class="why-item-desc">Personalized check-ins to support children with diverse learning speeds and
+                    distinct comfort levels.</p>
+                </div>
+              </li>
+
+              <li class="why-list-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Regular Practice Sessions</h3>
+                  <p class="why-item-desc">Consistent classroom drill sessions designed to gently reinforce muscle
+                    memory and mental speed.</p>
+                </div>
+              </li>
+
+              <li class="why-list-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="why-item-title">Child-Focused Training</h3>
+                  <p class="why-item-desc">Cultivating genuine interest in arithmetic rather than mechanical rote
+                    memorization.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Why Choose Supporting Real Image -->
+          <div class="why-media">
+            <div class="why-image-card">
+              <img src="assets/images/why-choose.png" alt="Engaged and smiling students actively practicing abacus"
+                class="why-img" width="800" height="600" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 9: STUDENT GALLERY
+         ========================================================================= -->
+    <section class="section section-soft" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">PHOTO GALLERY</div>
+          <h2 class="section-title" id="gallery-title">Learning Moments at Our Centre</h2>
+          <p class="section-subtitle">
+            A glimpse into our offline classroom sessions, guided practice, and enthusiastic student engagement.
+          </p>
+        </div>
+
+        <!-- 6 Responsive Gallery Images (Clean Presentation - No Overlays) -->
+        <div class="gallery-grid">
+          <!-- Gallery Item 1: Classroom Learning -->
+          <div class="gallery-item">
+            <img src="assets/images/gallery-1.png" alt="Children engaged in interactive abacus classroom learning"
+              class="gallery-img" width="800" height="600" loading="lazy">
+          </div>
+
+          <!-- Gallery Item 2: Abacus Practice -->
+          <div class="gallery-item">
+            <img src="assets/images/gallery-2.png" alt="Hands-on abacus practice and bead manipulation"
+              class="gallery-img" width="800" height="600" loading="lazy">
+          </div>
+
+          <!-- Gallery Item 3: Teacher Guidance -->
+          <div class="gallery-item">
+            <img src="assets/images/gallery-3.png" alt="Abacus instructor guiding and encouraging a student"
+              class="gallery-img" width="800" height="600" loading="lazy">
+          </div>
+
+          <!-- Gallery Item 4: Group Activities -->
+          <div class="gallery-item">
+            <img src="assets/images/gallery-4.png"
+              alt="Children collaborating enthusiastically on arithmetic challenges" class="gallery-img" width="800"
+              height="600" loading="lazy">
+          </div>
+
+          <!-- Gallery Item 5: Learning Sessions (Mental Visualization / Anzan) -->
+          <div class="gallery-item">
+            <img src="assets/images/gallery-5.png" alt="Student practicing intense mental arithmetic visualization"
+              class="gallery-img" width="800" height="600" loading="lazy">
+          </div>
+
+          <!-- Gallery Item 6: Student Achievements -->
+          <div class="gallery-item">
+            <img src="assets/images/gallery-6.png" alt="Proud student celebrating math milestone and progress"
+              class="gallery-img" width="800" height="600" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 10: PARENT TESTIMONIALS (SAMPLE DEMO CONTENT)
+         ========================================================================= -->
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">PARENT VOICES</div>
+          <h2 class="section-title" id="testimonials-title">What Parents Say</h2>
+          <p class="section-subtitle">
+            Feedback from parents who value structured, encouraging mental mathematics training for their children.
+          </p>
+        </div>
+
+        <!-- DEMO NOTICE COMMENT: The testimonials below are sample demonstration items. Must be replaced with verified client testimonials prior to final deployment. -->
+        <div class="demo-banner-box">
+          <span class="demo-badge-text">Notice</span>
+          <span class="demo-banner-desc">Sample Testimonial Content for Preview • To be replaced with genuine parent
+            feedback upon launch.</span>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-badge">Sample Demo Review</div>
+            <div class="star-rating" aria-label="5 out of 5 stars rating" role="img">
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "Demo testimonial: The learning environment looks engaging and supportive for children. The structured
+              approach helps build confidence in numbers from an early age."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">P1</div>
+              <div class="author-info">
+                <span class="author-name">[Parent Name Placeholder]</span>
+                <span class="author-role">Parent of 7-Year-Old Student</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-badge">Sample Demo Review</div>
+            <div class="star-rating" aria-label="5 out of 5 stars rating" role="img">
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "Demo testimonial: It is great to see how abacus training focuses on concentration as much as
+              calculations. The step-by-step guidance makes it simple for children to understand."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">P2</div>
+              <div class="author-info">
+                <span class="author-name">[Parent Name Placeholder]</span>
+                <span class="author-role">Parent of Grade 3 Student</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-badge">Sample Demo Review</div>
+            <div class="star-rating" aria-label="5 out of 5 stars rating" role="img">
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+              <span class="star-icon">★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "Demo testimonial: The friendly classroom atmosphere and patient teaching method help kids look forward to
+              their math sessions without feeling overwhelmed."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">P3</div>
+              <div class="author-info">
+                <span class="author-name">[Parent Name Placeholder]</span>
+                <span class="author-role">Parent of Grade 5 Student</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 11: FREQUENTLY ASKED QUESTIONS (ACCORDION)
+         ========================================================================= -->
+    <section class="section section-soft" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">COMMON QUERIES</div>
+          <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Find answers to commonly asked questions about our Abacus mental math programme, batches, and admissions.
+          </p>
+        </div>
+
+        <div class="faq-container">
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-1">
+              <span class="faq-title">What is Abacus training?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-ans-1">
+              <div class="faq-answer-inner">
+                <p>
+                  Abacus training is a time-tested calculation method that uses a physical bead frame to teach children
+                  foundational arithmetic. Over time, students transition from calculating with the physical tool to
+                  visualizing the bead movements mentally, solving math problems quickly and accurately.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-2">
+              <span class="faq-title">At what age can children start learning?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-ans-2">
+              <div class="faq-answer-inner">
+                <p>
+                  Children generally begin Abacus learning between 5 and 13 years old, once they have basic number
+                  recognition skills. <em>Note: Exact minimum age criteria and recommended batch allocations will be
+                    confirmed directly by the institute upon enquiry.</em>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-3">
+              <span class="faq-title">How are offline classes conducted?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-ans-3">
+              <div class="faq-answer-inner">
+                <p>
+                  Classes are conducted in comfortable offline classroom batches with small group sizes. Instructors
+                  provide direct hands-on demonstrations, guide finger movements, and organize timed practice and fun
+                  math activities to ensure consistent progress.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-4">
+              <span class="faq-title">How long does the course take?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-ans-4">
+              <div class="faq-answer-inner">
+                <p>
+                  The course is structured across progressive stages or levels. The duration for each level typically
+                  depends on weekly class frequency and individual student practice pace. <em>Specific duration and
+                    schedule will be provided by the institute team.</em>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-5">
+              <span class="faq-title">How can parents enquire about admission?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-ans-5">
+              <div class="faq-answer-inner">
+                <p>
+                  Parents can easily enquire by clicking any WhatsApp button on this page or visiting our center during
+                  working hours. Our coordinator will provide all information on upcoming batches, fees, and trial
+                  sessions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 12: FINAL WHATSAPP CALL TO ACTION
+         ========================================================================= -->
+    <section class="section final-cta-section" id="enquiry" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="cta-decor-circle cta-decor-1" aria-hidden="true"></div>
+          <div class="cta-decor-circle cta-decor-2" aria-hidden="true"></div>
+
+          <div class="cta-content">
+            <div class="cta-badge">GET IN TOUCH TODAY</div>
+            <h2 class="cta-title" id="cta-title">Give Your Child a New Way to Explore Mathematics</h2>
+            <p class="cta-desc">
+              Interested in learning more about our Abacus training programme? Contact us to know more about classes,
+              batch timings and upcoming admissions.
+            </p>
+
+            <div class="cta-actions">
+              <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-xl js-whatsapp-btn"
+                data-msg="Hello! I would like to get detailed information about admissions and new batches for Abacus training.">
+                <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.63C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.54 18.83L4.43 19.65L5.26 16.62L5.06 16.3C4.24 14.99 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.57 14.37C16.32 14.24 15.11 13.65 14.88 13.56C14.65 13.48 14.49 13.44 14.32 13.69C14.16 13.94 13.69 14.49 13.55 14.65C13.41 14.81 13.27 14.83 13.02 14.71C12.77 14.58 11.97 14.32 11.02 13.48C10.28 12.82 9.78 12.01 9.64 11.76C9.5 11.51 9.63 11.38 9.75 11.25C9.86 11.14 10 10.96 10.12 10.82C10.24 10.68 10.28 10.58 10.36 10.42C10.44 10.25 10.4 10.11 10.34 9.98C10.28 9.86 9.79 8.65 9.58 8.16C9.39 7.68 9.18 7.74 9.03 7.73H8.56C8.39 7.73 8.13 7.79 7.9 8.04C7.68 8.29 7.04 8.89 7.04 10.11C7.04 11.33 7.93 12.51 8.05 12.67C8.17 12.83 9.8 15.34 12.28 16.42C12.87 16.67 13.33 16.82 13.69 16.94C14.28 17.13 14.82 17.1 15.25 17.04C15.72 16.97 16.7 16.44 16.91 15.86C17.11 15.28 17.11 14.79 17.05 14.69C16.99 14.59 16.82 14.51 16.57 14.37Z" />
+                </svg>
+                <span>Chat with Us on WhatsApp</span>
+              </a>
+            </div>
+
+            <p class="cta-subnote">
+              Prompt response from our training coordinator • Placeholder WhatsApp: <span
+                class="client-phone-placeholder">+91 XXXXXXXXXX</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 13: CONTACT & FOOTER
+         ========================================================================= -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">REACH OUR CENTRE</div>
+          <h2 class="section-title" id="contact-title">Contact & Location Details</h2>
+          <p class="section-subtitle">
+            Find our learning centre location or send us a message via WhatsApp. We look forward to welcoming you and
+            your child.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Information Cards -->
+          <div class="contact-info-column">
+            <!-- Center Name & Location -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div class="contact-details">
+                <h3 class="contact-card-title">Centre Location (Placeholder)</h3>
+                <p class="contact-text">[Building Name / Floor, Main Road / Area]</p>
+                <p class="contact-text">[City, State - PIN Code Placeholder]</p>
+                <span class="contact-subtext">Centrally located with easy parking & access</span>
+              </div>
+            </div>
+
+            <!-- Phone / WhatsApp -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div class="contact-details">
+                <h3 class="contact-card-title">Phone & WhatsApp</h3>
+                <p class="contact-text">Mobile: <a href="tel:+91XXXXXXXXXX" class="contact-link">+91 XXXXXXXXXX</a></p>
+                <p class="contact-text">WhatsApp: <a href="https://wa.me/91XXXXXXXXXX" target="_blank"
+                    rel="noopener noreferrer" class="contact-link js-whatsapp-btn"
+                    data-msg="Hello! I would like to enquire about your Abacus courses.">+91 XXXXXXXXXX</a></p>
+                <span class="contact-subtext">Direct consultation for parents</span>
+              </div>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">⏰</div>
+              <div class="contact-details">
+                <h3 class="contact-card-title">Opening & Class Hours</h3>
+                <p class="contact-text">Monday – Saturday: 9:00 AM – 6:30 PM</p>
+                <p class="contact-text">Sunday: Special Weekend Batches</p>
+                <span class="contact-subtext">Walk-ins welcome during office hours</span>
+              </div>
+            </div>
+
+            <!-- Social Media Placeholders -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">🌐</div>
+              <div class="contact-details">
+                <h3 class="contact-card-title">Connect on Social Media</h3>
+                <div class="social-links-list">
+                  <a href="#" class="social-pill" aria-label="Facebook Profile Placeholder"
+                    title="Facebook (Demo Link)">
+                    <span>Facebook</span>
+                  </a>
+                  <a href="#" class="social-pill" aria-label="Instagram Profile Placeholder"
+                    title="Instagram (Demo Link)">
+                    <span>Instagram</span>
+                  </a>
+                  <a href="#" class="social-pill" aria-label="YouTube Channel Placeholder" title="YouTube (Demo Link)">
+                    <span>YouTube</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Interactive Placeholder Area -->
+          <div class="contact-map-column">
+            <div class="map-placeholder-card" role="region" aria-label="Centre location map placeholder">
+              <div class="map-placeholder-header">
+                <div class="map-pin-icon" aria-hidden="true">🗺️</div>
+                <div>
+                  <h3 class="map-title">Interactive Map Preview</h3>
+                  <p class="map-subtitle">Google Maps integration area for final client address</p>
+                </div>
+              </div>
+
+              <!-- Map Visual Placeholder -->
+              <div class="img-placeholder map-placeholder" data-ratio="16-10" role="img"
+                aria-label="Placeholder for Google Maps location preview">
+                <div class="placeholder-content">
+                  <div class="placeholder-icon-wrap">
+                    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+                      stroke-width="1.8">
+                      <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+                      <line x1="8" y1="2" x2="8" y2="18"></line>
+                      <line x1="16" y1="6" x2="16" y2="22"></line>
+                    </svg>
+                  </div>
+                  <span class="placeholder-tag">Google Map Embed Area</span>
+                  <span class="placeholder-label">[Insert Client Google Map Iframe Here]</span>
+                  <span class="placeholder-dimensions">Replace with responsive &lt;iframe&gt; upon client address
+                    confirmation</span>
+                </div>
+              </div>
+
+              <div class="map-placeholder-actions">
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <span>Open in Google Maps (Demo)</span>
+                  <svg class="btn-arrow" viewBox="0 0 20 20" width="14" height="14" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <a href="#home" class="brand-logo footer-logo" aria-label="Abacus Learning Centre Homepage">
+            <div class="brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="18" rx="2"></rect>
+                <line x1="2" y1="8" x2="22" y2="8"></line>
+                <line x1="6" y1="3" x2="6" y2="21"></line>
+                <line x1="12" y1="3" x2="12" y2="21"></line>
+                <line x1="18" y1="3" x2="18" y2="21"></line>
+                <circle cx="6" cy="5.5" r="1.5" fill="currentColor"></circle>
+                <circle cx="12" cy="5.5" r="1.5" fill="currentColor"></circle>
+                <circle cx="18" cy="12" r="1.5" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">ABACUS</span>
+              <span class="brand-subtitle">LEARNING CENTRE</span>
+            </div>
+          </a>
+          <p class="footer-about-text">
+            Inspiring calculation agility, concentration, and lasting mathematical confidence in children through
+            interactive Abacus training.
+          </p>
+          <div class="footer-trust-badge">
+            <span>✨ Demonstration Client Website</span>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Quick Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#home" class="footer-nav-link">Home</a></li>
+            <li><a href="#about" class="footer-nav-link">About Our Centre</a></li>
+            <li><a href="#abacus-intro" class="footer-nav-link">What is Abacus?</a></li>
+            <li><a href="#courses" class="footer-nav-link">Course Levels</a></li>
+            <li><a href="#benefits" class="footer-nav-link">Key Benefits</a></li>
+            <li><a href="#process" class="footer-nav-link">Learning Process</a></li>
+            <li><a href="#gallery" class="footer-nav-link">Photo Gallery</a></li>
+            <li><a href="#faq" class="footer-nav-link">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="footer-contact-col">
+          <h4 class="footer-col-title">Enquiry & Location</h4>
+          <p class="footer-contact-item">
+            <strong>Address:</strong> [Institute Address Placeholder, City, State]
+          </p>
+          <p class="footer-contact-item">
+            <strong>Phone:</strong> <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a>
+          </p>
+          <p class="footer-contact-item">
+            <strong>WhatsApp:</strong> <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+              class="js-whatsapp-btn" data-msg="Hello! I have a question regarding course admissions.">+91
+              XXXXXXXXXX</a>
+          </p>
+          <p class="footer-contact-item">
+            <strong>Office Hours:</strong> Mon - Sat: 9:00 AM - 6:30 PM
+          </p>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Copyright Strip -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; <span id="current-year">2026</span> <strong class="client-name-placeholder">ABACUS LEARNING
+            CENTRE</strong>. All rights reserved.
+        </div>
+        <div class="footer-disclaimer">
+          <span>Demo Website for Client Presentation & Review • Content & Branding are Subject to Final
+            Customization</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       FLOATING WHATSAPP BUTTON (ALWAYS ACCESSIBLE)
+       ========================================================================= -->
+  <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+    class="floating-whatsapp-btn js-whatsapp-btn" id="floating-whatsapp"
+    data-msg="Hello! I would like to enquire about Abacus training for my child. Please share details."
+    aria-label="Chat with our Abacus team on WhatsApp">
+    <div class="floating-tooltip">Chat on WhatsApp</div>
+    <div class="floating-pulse-ring" aria-hidden="true"></div>
+    <div class="floating-icon-wrap" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+        <path
+          d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.63C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.54 18.83L4.43 19.65L5.26 16.62L5.06 16.3C4.24 14.99 3.8 13.47 3.8 11.91C3.8 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.57 14.37C16.32 14.24 15.11 13.65 14.88 13.56C14.65 13.48 14.49 13.44 14.32 13.69C14.16 13.94 13.69 14.49 13.55 14.65C13.41 14.81 13.27 14.83 13.02 14.71C12.77 14.58 11.97 14.32 11.02 13.48C10.28 12.82 9.78 12.01 9.64 11.76C9.5 11.51 9.63 11.38 9.75 11.25C9.86 11.14 10 10.96 10.12 10.82C10.24 10.68 10.28 10.58 10.36 10.42C10.44 10.25 10.4 10.11 10.34 9.98C10.28 9.86 9.79 8.65 9.58 8.16C9.39 7.68 9.18 7.74 9.03 7.73H8.56C8.39 7.73 8.13 7.79 7.9 8.04C7.68 8.29 7.04 8.89 7.04 10.11C7.04 11.33 7.93 12.51 8.05 12.67C8.17 12.83 9.8 15.34 12.28 16.42C12.87 16.67 13.33 16.82 13.69 16.94C14.28 17.13 14.82 17.1 15.25 17.04C15.72 16.97 16.7 16.44 16.91 15.86C17.11 15.28 17.11 14.79 17.05 14.69C16.99 14.59 16.82 14.51 16.57 14.37Z" />
+      </svg>
+    </div>
+  </a>
+
+  <!-- Vanilla JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
